@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System
 
 A Python and MySQL-based Student Management System developed as a beginner-level project.
